@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth focus ring */
+@layer utilities {
+  .focus-ring {
+    @apply focus:outline-none focus:ring-2 focus:ring-blue-600/50 focus:ring-offset-2 focus:ring-offset-white;
+  }
+}
+
+/* Animations */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  .card { @apply bg-white/90 backdrop-blur rounded-2xl shadow-lg ring-1 ring-gray-100; }
+  .stat { @apply rounded-xl bg-white shadow ring-1 ring-gray-100 p-4; }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply text-gray-700;
+}
